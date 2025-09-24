@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-fe9d60236bcf31201ea7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Crypto_4_1",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Crypto_4_1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Crypto_4_1-Debug-a2f6bff6e7428a055959.json",
+					"name" : "Crypto_4_1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Crypto_4_1_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Crypto_4_1_autogen-Debug-236084d041514f8bcf62.json",
+					"name" : "Crypto_4_1_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Crypto_4_1_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Crypto_4_1_autogen_timestamp_deps-Debug-5243cd9742e82d2f846a.json",
+					"name" : "Crypto_4_1_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Cmake/Crypto_4_1/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug",
+		"source" : "C:/Cmake/Crypto_4_1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
